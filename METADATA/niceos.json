@@ -1,0 +1,103 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:perl-convert-bencode:perl-convert-bencode:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "perl",
+      "perl(Exporter)",
+      "perl(ExtUtils::MakeMaker) >= 6.76",
+      "perl(Test::Harness)",
+      "perl(Test::More) >= 0.45",
+      "perl(bytes)",
+      "perl(locale)",
+      "perl(strict)",
+      "perl(warnings)"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/perl-Convert-Bencode@1.03-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "f2df61de66a4ea7f7f6cca4c67aaff1e94eac1fe390c2b17f3fe933977d3f290",
+  "metadata_format": 2,
+  "package_dir": "perl-Convert-Bencode",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/perl-Convert-Bencode.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "Convert-Bencode-1.03.tar.gz",
+        "gost12": "b606de414b1175e817cdbc4da012ac5db8716733ceec842bfc0cd29182ff3894",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "Convert-Bencode-1.03.tar.gz",
+        "remote_url": "https://cpan.metacpan.org/modules/by-module/Convert/Convert-Bencode-1.03.tar.gz",
+        "sha256": "269f3df865692596de214fe42b92dcf87d6a6bc22ddb7ed2abc7f48b82e45e6c",
+        "size": 10640,
+        "token": "https://cpan.metacpan.org/modules/by-module/Convert/Convert-Bencode-1.03.tar.gz",
+        "wanted": "Convert-Bencode-1.03.tar.gz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "1.03-1",
+    "gost12": "33ca832d418ecaf2222145d765afb4052cf1452d9326aa8da9d3feb07c1a68b9",
+    "license": "GPL-1.0-or-later OR Artistic-1.0-Perl",
+    "name_tag": "perl-Convert-Bencode",
+    "preprocessed_sha256": "ad066b73795379f940cd2990cddf2bb1730aa96ff3bfbd365a869553c3ace90c",
+    "release": "1",
+    "sha256": "b18fd865d1730a01cb4e0372663f00573dcb7b7abf73827063ad31d3354b1bd8",
+    "summary": "Encode and decode bencoded strings in Perl",
+    "url": "https://metacpan.org/release/Convert-Bencode",
+    "version": "1.03"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "cpan.metacpan.org",
+      "metacpan.org"
+    ]
+  }
+}

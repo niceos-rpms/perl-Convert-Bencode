@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "Convert-Bencode-1.03.tar.gz",
+      "gost12": "b606de414b1175e817cdbc4da012ac5db8716733ceec842bfc0cd29182ff3894",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "Convert-Bencode-1.03.tar.gz",
+      "remote_url": "https://cpan.metacpan.org/modules/by-module/Convert/Convert-Bencode-1.03.tar.gz",
+      "sha256": "269f3df865692596de214fe42b92dcf87d6a6bc22ddb7ed2abc7f48b82e45e6c",
+      "size": 10640,
+      "token": "https://cpan.metacpan.org/modules/by-module/Convert/Convert-Bencode-1.03.tar.gz",
+      "wanted": "Convert-Bencode-1.03.tar.gz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "perl-Convert-Bencode",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "1.03-1",
+    "name": "perl-Convert-Bencode",
+    "release": "1",
+    "version": "1.03"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "perl-Convert-Bencode.spec",
+    "gost12": "33ca832d418ecaf2222145d765afb4052cf1452d9326aa8da9d3feb07c1a68b9",
+    "preprocessed_sha256": "ad066b73795379f940cd2990cddf2bb1730aa96ff3bfbd365a869553c3ace90c",
+    "sha256": "b18fd865d1730a01cb4e0372663f00573dcb7b7abf73827063ad31d3354b1bd8"
+  }
+}
